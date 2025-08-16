@@ -137,7 +137,7 @@ class CustomBlockData(block: Block, plugin: Plugin) : PersistentDataContainer {
 
     companion object {
         private val DEFAULT_PACKAGE = charArrayOf(
-            'c','o','m','.','j','e','f','f','_','m','e','d','i','a','.','c','u','s','t','o','m','b','l','o','c','k','d','a','t','a'
+            'z','o','n','e','.','v','a','o','.','b','l','o','c','k','M','e','m','o','r','y'
         )
         private val DIRTY_BLOCKS: MutableSet<Map.Entry<UUID, BlockVector>> = HashSet()
         private val PRIMITIVE_DATA_TYPES = arrayOf(
@@ -187,7 +187,7 @@ class CustomBlockData(block: Block, plugin: Plugin) : PersistentDataContainer {
                 try {
                     val plugin = JavaPlugin.getProvidingPlugin(CustomBlockData::class.java)
                     plugin.logger.warning(
-                        "Nag author(s) ${plugin.description.authors.joinToString(", ")} of plugin ${plugin.name} for not relocating the CustomBlockData package."
+                        "Nag author(s) ${plugin.description.authors.joinToString(", ")} of plugin ${plugin.name} for not relocating the BlockMemory package."
                     )
                 } catch (_: IllegalArgumentException) {
                 }
